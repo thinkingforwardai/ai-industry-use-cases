@@ -1,8 +1,28 @@
 # AI Industry Use Cases
 
-Search 70 documented workflows from seven industries by problem, metric, owner or operating constraint.
+Search 90 documented workflows from nine industries by problem, metric, owner or operating constraint.
 
 A local tool from [Thinking Forward](https://thinkingforward.ai/). Python 3.10 or later. No packages, API keys, model calls or telemetry.
+
+## The Enterprise AI Value Playbook 2027
+
+By [Jakub Polec](https://jakubpolec.com/) & Thinking Forward. Compare nine industries and 90 supervised pilots. Each case includes a KPI, a suggested test and a link to the original workflow.
+
+[Interactive edition](https://thinkingforward.ai/value-2027/) · [PDF](https://thinkingforward.ai/value-2027/playbook.pdf) · [Full Markdown](2027/playbook.md) · [CSV](2027/index.csv) · [JSON](2027/index.json) · [Scoring rules](2027/method.json)
+
+The Thinking Forward AI Value Index ranks candidates for investigation under editorial assumptions. No measured customer results are included. Change the raw inputs in the interactive edition before making a shortlist. A high score cannot override a failed safety check.
+
+- [Manufacturing](2027/manufacturing.md)
+- [Retail & E-Commerce](2027/retail-ecommerce.md)
+- [Financial Services](2027/financial-services.md)
+- [Healthcare](2027/healthcare.md)
+- [Energy & Utilities](2027/energy-utilities.md)
+- [Logistics & Supply Chain](2027/logistics-supply-chain.md)
+- [Professional Services](2027/professional-services.md)
+- [Telecommunications](2027/telecommunications.md)
+- [Real Estate & Construction](2027/real-estate-construction.md)
+
+Cite Jakub Polec & Thinking Forward, *The Enterprise AI Value Playbook 2027*, v1.0, December 2026. Include the workflow URL and describe any adjustments.
 
 ## Try it
 
