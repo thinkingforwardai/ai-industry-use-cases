@@ -1,3 +1,5 @@
+[![Thinking Forward](https://raw.githubusercontent.com/thinkingforwardai/.github/master/profile/assets/thinking-forward-banner.png)](https://thinkingforward.ai/)
+
 # AI Industry Use Cases
 
 Search 90 documented workflows from nine industries by problem, metric, owner or operating constraint.
@@ -23,6 +25,10 @@ The Thinking Forward AI Value Index ranks candidates for investigation under edi
 - [Real Estate & Construction](2027/real-estate-construction.md)
 
 Cite Jakub Polec & Thinking Forward, *The Enterprise AI Value Playbook 2027*, v1.0, December 2026. Include the workflow URL and describe any adjustments.
+
+[Interactive report](https://thinkingforward.ai/value-2027/) · [PDF](https://thinkingforward.ai/value-2027/playbook.pdf) · [Hugging Face](https://huggingface.co/datasets/jpolec/enterprise-ai-value-index-2027) · [Kaggle](https://www.kaggle.com/datasets/jakubpolec/enterprise-ai-value-index-2027)
+
+[Analysis examples](2027/analysis.py) · [CITATION.cff](CITATION.cff) · [BibTeX](CITATION.bib)
 
 ## Try it
 
