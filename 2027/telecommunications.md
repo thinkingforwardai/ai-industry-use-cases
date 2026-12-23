@@ -1,12 +1,8 @@
 # The Enterprise AI Value Playbook 2027
 
-By Jakub Polec & Thinking Forward · [Interactive edition](https://thinkingforward.ai/value-2027/) · 22 December 2026 UTC
-
-90 AI Use Cases. 9 Industries. Executive KPIs.
+Polec, J. & Thinking Forward (2026). *Thinking Forward AI Value Index*, dataset edition 2027.1. [Source edition](https://github.com/thinkingforwardai/ai-industry-use-cases/releases/tag/value-2027.1) · [Original methodology](https://thinkingforward.ai/value-2027/#method) · [Python implementation](https://github.com/thinkingforwardai/ai-value-index)
 
 Thinking Forward AI Value Index v1.0 uses editorial assumptions for a supervised pilot at an established operator with historical records. No company supplied performance data or validated these scores. All numerical targets in the cases are illustrative. The index measures priority for investigation. It cannot predict returns or authorize deployment.
-
-## Thinking Forward AI Value Index
 
 Rate each dimension from 1 to 3. Higher time-to-value ratings mean faster evidence. Replace complexity and risk with 4 minus the raw rating. For each adjusted rating subtract 1, multiply by half its percentage weight and sum. Range 0 to 100. We give financial exposure twice the weight of each operational constraint. Reuse matters less for a first pilot.
 
@@ -19,9 +15,9 @@ Rate each dimension from 1 to 3. Higher time-to-value ratings mean faster eviden
 
 A one-level change in financial impact moves the index by 15 points. Treat smaller differences cautiously. For example, 3 / 2 / 2 / 3 / 1 / 2 gives 30 + 7.5 + 7.5 + 15 + 15 + 5 = 80. Without reconciled data or approval for the intended use, pause regardless of score.
 
-## Telecommunications
+Use the workflow title to open its implementation and financial validation guide.
 
-Trace tickets to the first alarm and the last repair. A shorter call can create a second truck roll. Compare total cost per resolved fault and check repeat visits.
+## Telecommunications
 
 ### [Fibre installation](https://thinkingforward.ai/telecommunications/fibre-install/) · 80/100
 
@@ -33,10 +29,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Check access confirmation, port availability and appointment evidence.
 - **Data** Building access log, port inventory and work schedule
 - **Controls** Missing access consent blocks the proposed appointment.
-- **First test** Replay closed cases with the installation manager. Compare the proposed output with recorded decisions. Match cancellations to access records and count false blocks.
-- **Validation** Match cancellations to access records and count false blocks.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-fibre-install)
+[Full case and validation](https://thinkingforward.ai/telecommunications/fibre-install/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-fibre-install)
 
 ### [Site energy review](https://thinkingforward.ai/telecommunications/site-power/) · 80/100
 
@@ -48,10 +42,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Compare energy per traffic unit with similar sites and flag outliers.
 - **Data** Meter readings, traffic aggregates and equipment changes
 - **Controls** Exclude replaced meters pending engineering review. Never change power settings.
-- **First test** Replay closed cases with the energy manager. Compare the proposed output with recorded decisions. Check like-for-like sites and invoices after approved work.
-- **Validation** Check like-for-like sites and invoices after approved work.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-site-power)
+[Full case and validation](https://thinkingforward.ai/telecommunications/site-power/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-site-power)
 
 ### [Roaming reconciliation](https://thinkingforward.ai/telecommunications/roaming-charges/) · 77.5/100
 
@@ -63,10 +55,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Match usage windows to applicable tariff versions and list exceptions.
 - **Data** Pseudonymous usage totals, tariff register and invoices
 - **Controls** Overlapping tariffs require settlement review. Never issue a debit.
-- **First test** Replay closed cases with the roaming settlement lead. Compare the proposed output with recorded decisions. Reconcile confirmed corrections with partner settlements.
-- **Validation** Reconcile confirmed corrections with partner settlements.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-roaming-charges)
+[Full case and validation](https://thinkingforward.ai/telecommunications/roaming-charges/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-roaming-charges)
 
 ### [Repair dispatch](https://thinkingforward.ai/telecommunications/field-repair/) · 72.5/100
 
@@ -78,10 +68,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Match the fault and equipment revision to van stock before dispatch.
 - **Data** Work orders, equipment revisions and stock ledger
 - **Controls** Flag a stale stock count for dispatch review. Do not assign a crew.
-- **First test** Replay closed cases with the field service lead. Compare the proposed output with recorded decisions. Reconcile visit IDs with closed jobs by equipment type.
-- **Validation** Reconcile visit IDs with closed jobs by equipment type.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-field-repair)
+[Full case and validation](https://thinkingforward.ai/telecommunications/field-repair/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-field-repair)
 
 ### [Care queue routing](https://thinkingforward.ai/telecommunications/care-routing/) · 70/100
 
@@ -93,10 +81,8 @@ Financial impact 2 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Suggest the queue from the stated issue and active service type.
 - **Data** Redacted transcripts, queue rules and service types
 - **Controls** Unclear language or intent goes to a human queue.
-- **First test** Replay closed cases with the care operations lead. Compare the proposed output with recorded decisions. Audit incorrect routing by language and product.
-- **Validation** Audit incorrect routing by language and product.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-care-routing)
+[Full case and validation](https://thinkingforward.ai/telecommunications/care-routing/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-care-routing)
 
 ### [Order recovery](https://thinkingforward.ai/telecommunications/order-fallout/) · 70/100
 
@@ -108,10 +94,8 @@ Financial impact 2 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Locate the last successful step and prepare an exception ticket.
 - **Data** Order events, service inventory and activation status
 - **Controls** Escalate duplicate service IDs. Do not activate lines.
-- **First test** Replay closed cases with the provisioning lead. Compare the proposed output with recorded decisions. Check elapsed time and repeat failures for the same product.
-- **Validation** Check elapsed time and repeat failures for the same product.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-order-fallout)
+[Full case and validation](https://thinkingforward.ai/telecommunications/order-fallout/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-order-fallout)
 
 ### [Bill explanation](https://thinkingforward.ai/telecommunications/billing-disputes/) · 62.5/100
 
@@ -123,10 +107,8 @@ Financial impact 2 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Draft an explanation with the charge line, package terms and effective date.
 - **Data** Bill lines, product catalogue and effective dates
 - **Controls** Route unmatched discounts to billing. Never grant a credit.
-- **First test** Replay closed cases with the billing manager. Compare the proposed output with recorded decisions. Compare repeat contacts for matched dispute categories.
-- **Validation** Compare repeat contacts for matched dispute categories.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-billing-disputes)
+[Full case and validation](https://thinkingforward.ai/telecommunications/billing-disputes/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-billing-disputes)
 
 ### [Capacity planning](https://thinkingforward.ai/telecommunications/capacity-planning/) · 57.5/100
 
@@ -138,10 +120,8 @@ Financial impact 2 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Separate event spikes from recurrent load and rank sites for review.
 - **Data** Aggregated load counters, site register and event calendar
 - **Controls** Missing busy-hour samples stop ranking. No network changes.
-- **First test** Replay closed cases with the capacity planner. Compare the proposed output with recorded decisions. Backtest against later busy hours and the current planning rule.
-- **Validation** Backtest against later busy hours and the current planning rule.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-capacity-planning)
+[Full case and validation](https://thinkingforward.ai/telecommunications/capacity-planning/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-capacity-planning)
 
 ### [Service credit evidence](https://thinkingforward.ai/telecommunications/sla-evidence/) · 47.5/100
 
@@ -153,10 +133,8 @@ Financial impact 1 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Prepare a timeline with planned maintenance separated from interruption time.
 - **Data** Service terms, maintenance calendar and incident history
 - **Controls** Disputed exclusions go to the contract owner. No credit is posted.
-- **First test** Replay closed cases with the enterprise service lead. Compare the proposed output with recorded decisions. Recompute sampled windows against approved service records.
-- **Validation** Recompute sampled windows against approved service records.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-sla-evidence)
+[Full case and validation](https://thinkingforward.ai/telecommunications/sla-evidence/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-sla-evidence)
 
 ### [Outage triage](https://thinkingforward.ai/telecommunications/outage-triage/) · 42.5/100
 
@@ -168,8 +146,9 @@ Financial impact 2 / Implementation complexity 3 / Data readiness 2 / Time to va
 - **Approach** Group alarms by upstream link and draft a single incident with affected sites.
 - **Data** Alarm feed, topology snapshot and change log
 - **Controls** Escalate conflicting topology to the duty engineer. Never reset a site.
-- **First test** Replay closed cases with the incident commander. Compare the proposed output with recorded decisions. Compare with resolved incidents and count missed priority sites.
-- **Validation** Compare with resolved incidents and count missed priority sites.
 
-[Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-outage-triage)
+[Full case and validation](https://thinkingforward.ai/telecommunications/outage-triage/) · [Cost model](https://thinkingforward.ai/telecommunications/value-case/#workflow-model-outage-triage)
 
+## Reuse
+
+© 2026 Thinking Forward. This 2027.1 edition licenses original data and publications under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt them commercially with attribution, a license link and an indication of changes. Retain the source URL for each workflow. Code uses the [MIT license](../LICENSE). Earlier releases retain their original terms. No rights to unpublished internal materials are granted.

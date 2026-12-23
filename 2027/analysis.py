@@ -18,7 +18,7 @@ def analyse(path):
     threshold = median(float(r["index"]) for r in rows)
     for r in rows:
         if int(r["Regulatory risk"]) == 3 and float(r["index"]) > threshold:
-            print(r["id"], r["kpi"], r["safeguards"])
+            print(r["id"], r["kpi"], r["source_url"])
 
 if __name__ == "__main__":
     analyse(Path(__file__).with_name("index.csv"))

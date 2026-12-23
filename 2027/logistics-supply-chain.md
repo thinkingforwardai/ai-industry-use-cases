@@ -1,12 +1,8 @@
 # The Enterprise AI Value Playbook 2027
 
-By Jakub Polec & Thinking Forward · [Interactive edition](https://thinkingforward.ai/value-2027/) · 22 December 2026 UTC
-
-90 AI Use Cases. 9 Industries. Executive KPIs.
+Polec, J. & Thinking Forward (2026). *Thinking Forward AI Value Index*, dataset edition 2027.1. [Source edition](https://github.com/thinkingforwardai/ai-industry-use-cases/releases/tag/value-2027.1) · [Original methodology](https://thinkingforward.ai/value-2027/#method) · [Python implementation](https://github.com/thinkingforwardai/ai-value-index)
 
 Thinking Forward AI Value Index v1.0 uses editorial assumptions for a supervised pilot at an established operator with historical records. No company supplied performance data or validated these scores. All numerical targets in the cases are illustrative. The index measures priority for investigation. It cannot predict returns or authorize deployment.
-
-## Thinking Forward AI Value Index
 
 Rate each dimension from 1 to 3. Higher time-to-value ratings mean faster evidence. Replace complexity and risk with 4 minus the raw rating. For each adjusted rating subtract 1, multiply by half its percentage weight and sum. Range 0 to 100. We give financial exposure twice the weight of each operational constraint. Reuse matters less for a first pilot.
 
@@ -19,9 +15,9 @@ Rate each dimension from 1 to 3. Higher time-to-value ratings mean faster eviden
 
 A one-level change in financial impact moves the index by 15 points. Treat smaller differences cautiously. For example, 3 / 2 / 2 / 3 / 1 / 2 gives 30 + 7.5 + 7.5 + 15 + 15 + 5 = 80. Without reconciled data or approval for the intended use, pause regardless of score.
 
-## Logistics & Supply Chain
+Use the workflow title to open its implementation and financial validation guide.
 
-Match lanes by load and service promise. Check billed detention and empty mileage together. Shorter routes can transfer costs to waiting time at the dock.
+## Logistics & Supply Chain
 
 ### [Yard & dock appointment optimisation](https://thinkingforward.ai/logistics-supply-chain/yard-dock/) · 87.5/100
 
@@ -33,10 +29,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Predict trailer unload times by load type and dynamically schedule dock doors, yard jockeys and staging lanes.
 - **Data** YMS/WMS gate-in/out logs, ASN load manifests, dock door capabilities and carrier appointment records.
 - **Controls** Manual gate-house override for priority cold-chain or late-cutoff express vehicles.
-- **First test** Deploy dynamic unload-time estimates on one high-volume cross-dock facility for 60 days.
-- **Validation** Measure average gate-to-gate minutes and monthly carrier detention claims at the pilot DC.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-yard-dock)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/yard-dock/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-yard-dock)
 
 ### [Carrier tender & performance scoring](https://thinkingforward.ai/logistics-supply-chain/carrier-selection/) · 85/100
 
@@ -48,10 +42,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Score carrier acceptance probability, real-time OTIF reliability and lane cost to rank optimal tender waterfalls.
 - **Data** 12 months TMS tender/reject logs, carrier scorecards and contract vs spot rate history.
 - **Controls** Respect contractual minimum volume commitments and approved carrier safety ratings.
-- **First test** Backtest carrier acceptance scoring on top 30 high-rejection lanes to quantify avoided spot premiums.
-- **Validation** Track primary tender acceptance rate and total freight cost per shipment vs prior quarter.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-carrier-selection)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/carrier-selection/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-carrier-selection)
 
 ### [Dynamic spot & tender pricing engine](https://thinkingforward.ai/logistics-supply-chain/spot-pricing/) · 85/100
 
@@ -63,10 +55,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Predict buy-rate capacity, backhaul network value and win probability per lane inside strict floor-margin guardrails.
 - **Data** 24 months historical quotes (won & lost), actual carrier buy-rates, spot market indices and network balance data.
 - **Controls** Hard deterministic minimum-margin floors and commercial manager approval on strategic contract bids.
-- **First test** Shadow-score 1,000 live spot RFQs across top 50 lanes to verify margin uplift vs manual desk quotes.
-- **Validation** Measure realised gross margin % and quote-to-close conversion on priced lanes vs control lanes.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-spot-pricing)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/spot-pricing/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-spot-pricing)
 
 ### [Dynamic routing & backhaul optimisation](https://thinkingforward.ai/logistics-supply-chain/dynamic-routing/) · 80/100
 
@@ -78,10 +68,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Run daily constrained VRP optimisation across order pools, backhaul loads, truck cube and EU/DOT driver-hour rules inside your TMS.
 - **Data** 12 months TMS shipment history, lane rates, vehicle cube/weight specs and driver-hour constraints.
 - **Controls** Hard regulatory constraints for driving/rest hours, hazmat compatibility and customer dock windows.
-- **First test** Replay 60 days of historical orders across two core corridors to quantify achievable empty-mile and truck-count reduction.
-- **Validation** Compare realised cost per ton-km and subcontracted carrier spend on pilot corridors vs matched baseline lanes.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-dynamic-routing)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/dynamic-routing/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-dynamic-routing)
 
 ### [Dynamic DC slotting & wave optimisation](https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting/) · 80/100
 
@@ -93,10 +81,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 3 / Time to va
 - **Approach** Re-rank SKU bin placement using co-order affinity and seasonal velocity, paired with balanced wave picking tied to dock cut-offs.
 - **Data** 12 months WMS order-line and pick-path timestamps, rack/bin geometry and SKU weight/cube attributes.
 - **Controls** Enforce ergonomic weight/height rules, hazmat segregation and zero disruption to live peak shifts.
-- **First test** Simulate slotting moves on one DC’s top 20% velocity SKUs to verify travel-distance reduction before moving pallets.
-- **Validation** Measure picks per paid labour hour and temporary agency staffing bills against prior-year peak.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-warehouse-slotting)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-warehouse-slotting)
 
 ### [Predictive ETA & detention control tower](https://thinkingforward.ai/logistics-supply-chain/control-tower-eta/) · 72.5/100
 
@@ -108,10 +94,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Fuse AIS/ELD telemetry, port dwell times and weather feeds to forecast exceptions 24–72h early and queue corrective actions.
 - **Data** Carrier ELD/AIS visibility feeds, TMS milestones, terminal gate dwell history and contract free-time rules.
 - **Controls** Alert throttling so control-tower teams only see actionable exceptions above agreed delay thresholds.
-- **First test** Benchmark ETA accuracy on top 10 high-demurrage lanes for 30 days before activating automated dock re-booking workflows.
-- **Validation** Reconcile monthly carrier detention/demurrage invoices and retail OTIF chargebacks pre vs post.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-control-tower-eta)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/control-tower-eta/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-control-tower-eta)
 
 ### [Parcel & hub volume forecasting](https://thinkingforward.ai/logistics-supply-chain/network-capacity/) · 72.5/100
 
@@ -123,10 +107,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Forecast 14-day hub and depot parcel volumes by integrating shipper promo calendars, historical seasonality and macro signals.
 - **Data** 24 months depot scan volumes, top shipper promo schedules and regional holiday calendars.
 - **Controls** Human network planners retain override authority for unannounced shipper flash sales.
-- **First test** Run 60-day rolling 14-day forecast comparison across top 5 sorting hubs against current planning spreadsheets.
-- **Validation** Measure reduction in last-minute spot linehaul bookings and sortation overtime hours.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-network-capacity)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/network-capacity/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-network-capacity)
 
 ### [Customs IDP & automated freight audit](https://thinkingforward.ai/logistics-supply-chain/customs-freight-audit/) · 65/100
 
@@ -138,10 +120,8 @@ Financial impact 3 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Extract multi-format shipping documents, validate HS/denied-party rules and audit carrier invoices line-by-line against rate cards.
 - **Data** Historical BOLs/commercial invoices, carrier PDF/EDI bills, contract rate cards and national HS tariff tables.
 - **Controls** Licensed customs broker approval for flagged HS/dual-use items; deterministic math for invoice variance checks.
-- **First test** Audit 90 days of paid carrier invoices and 500 customs declarations to measure immediate cash recovery and extraction accuracy.
-- **Validation** Count verified carrier credit notes collected and brokerage FTE hours reallocated.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-customs-freight-audit)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/customs-freight-audit/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-customs-freight-audit)
 
 ### [Shipper WISMO & freight claims triage](https://thinkingforward.ai/logistics-supply-chain/claims-cx/) · 62.5/100
 
@@ -153,10 +133,8 @@ Financial impact 2 / Implementation complexity 2 / Data readiness 2 / Time to va
 - **Approach** Automate live shipment-status responses from TMS/EDI milestones and assemble structured damage-claim packets with POD/photo checks.
 - **Data** TMS milestone APIs, ePOD document repository, email/ticketing logs and carrier liability rules.
 - **Controls** Human claim adjusters approve all payout settlements above deterministic threshold limits.
-- **First test** Automate status replies and POD retrieval for top 30 B2B accounts with human review for the first two weeks.
-- **Validation** Measure CS tickets handled per FTE and reduction in average claim settlement days.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-claims-cx)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/claims-cx/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-claims-cx)
 
 ### [Fleet telematics predictive maintenance](https://thinkingforward.ai/logistics-supply-chain/fleet-pdm/) · 35/100
 
@@ -168,8 +146,9 @@ Financial impact 3 / Implementation complexity 3 / Data readiness 1 / Time to va
 - **Approach** Score OEM CAN-bus/J1939 fault codes, coolant/oil trends and brake wear to trigger workshop service during planned depot stops.
 - **Data** OEM telematics/ELD streams, workshop repair-order history and parts inventory logs.
 - **Controls** Safety-critical alerts (brakes/steering) bypass batch scheduling for immediate driver stop-work protocols.
-- **First test** Backtest fault-code sequences across 200 tractors against 18 months of historical roadside towing events.
-- **Validation** Track unplanned roadside breakdowns per 100k km and emergency recovery invoices.
 
-[Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-fleet-pdm)
+[Full case and validation](https://thinkingforward.ai/logistics-supply-chain/fleet-pdm/) · [Cost model](https://thinkingforward.ai/logistics-supply-chain/value-case/#workflow-model-fleet-pdm)
 
+## Reuse
+
+© 2026 Thinking Forward. This 2027.1 edition licenses original data and publications under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt them commercially with attribution, a license link and an indication of changes. Retain the source URL for each workflow. Code uses the [MIT license](../LICENSE). Earlier releases retain their original terms. No rights to unpublished internal materials are granted.

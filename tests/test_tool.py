@@ -18,7 +18,13 @@ class ToolTest(unittest.TestCase):
         rows = read('2027/index.json')
         method = read('2027/method.json')
         self.assertEqual(len(rows),90)
-        self.assertEqual([x['url'] for x in rows],[x['url'] for x in read('workflows.json')])
+        self.assertEqual(rows, read('workflows.json'))
+        for row in rows:
+            self.assertEqual(len(row), 23)
+            self.assertTrue({'firstStep','validation'}.isdisjoint(row))
+            self.assertEqual(row['version'], '2027.1')
+            self.assertEqual(row['source_url'], 'https://thinkingforward.ai/' + row['id'] + '/')
+        self.assertEqual([x['source_url'] for x in rows],[x['source_url'] for x in read('workflows.json')])
         self.assertEqual(sum(method['weights']),100)
         for row in rows:
             score = 0

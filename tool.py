@@ -23,13 +23,15 @@ def search(data, industry='', query=''):
     seen = set()
     matches = []
     for row in data:
-        require_fields(row, 'industry name url kpi owner problem solution requiredData firstStep safeguards validation')
-        if row['url'] in seen or not row['url'].startswith('https://thinkingforward.ai/'):
+        if isinstance(row, dict) and 'source_url' not in row and 'url' in row:
+            row = {**row, 'source_url': row['url']}
+        require_fields(row, 'industry name source_url kpi owner problem solution requiredData safeguards')
+        if row['source_url'] in seen or not row['source_url'].startswith('https://thinkingforward.ai/'):
             raise ValueError('Duplicate or invalid workflow URL')
-        seen.add(row['url'])
+        seen.add(row['source_url'])
         if industry.casefold() not in row['industry'].casefold():
             continue
-        if query.casefold() in ' '.join(row.values()).casefold():
+        if query.casefold() in ' '.join(map(str, row.values())).casefold():
             matches.append(row)
     return matches
 
@@ -38,7 +40,7 @@ def assess(data, industry='', query='', as_json=False):
     matches = search(data, industry, query)
     if as_json:
         return json.dumps(matches, ensure_ascii=False, indent=2), True
-    return '\n'.join(' · '.join(r[k] for k in ('industry', 'name', 'kpi', 'url'))
+    return '\n'.join(' · '.join(r[k] for k in ('industry', 'name', 'kpi', 'source_url'))
                      for r in matches) or 'No matching workflows', True
 
 
